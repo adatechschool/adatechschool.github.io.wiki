@@ -3,6 +3,7 @@ Ceci est le wiki d'Ada Tech School. Ici nous allons constituer une base de conna
 ## Liste des pages
 
 - [[Encadrant]]
+- [[Questionnaire type de fin de stage]]
 
 
 ## Notes en vrac
