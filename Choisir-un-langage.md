@@ -15,4 +15,4 @@ Et moi, je pense que ça dépends. Essayons de lister des critères. Je choisi l
 
 Au moment de ce choix, il y a souvent très peu de containte extérieure (ce qui est rarement le cas au moment de rejoindre un emploi où l'équipe aura déjà choisi un langage par exemple).
 
-Comment constituer une grille de choix ?
+Comment constituer une grille de choix ? Un point intéressant serais, quoiqu'il arrive, de documenter cette grille de choix pour pouvoir revenir dessus si un critère change ou un nouveau apparait.
