@@ -1,10 +1,12 @@
 Ceci est le wiki d'Ada Tech School. Ici nous allons constituer une base de connaissance de ce qu'est notre école.
 
-## Liste des pages
+## Personnes
 
 - [[Encadrant]]
-- [[Questionnaire]]
 
+## Cursus et pédagogie
+
+- [[Questionnaire]]
 
 ## Notes en vrac
 
