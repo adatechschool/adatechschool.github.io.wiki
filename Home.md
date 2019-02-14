@@ -6,6 +6,7 @@ Ceci est le wiki d'Ada Tech School. Ici nous allons constituer une base de conna
 
 ## Cursus et pédagogie
 
+- [[Choisir un langage]]
 - [[Projets]]
 - [[Questionnaire]]
 
