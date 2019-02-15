@@ -49,3 +49,5 @@ Est-ce que d'un point de vue de Freinet,
 
 En laissant une liste fourni, nous pourrions laisser libre les personnes d'explorer ce qu'elles souhaitent.
 
+
+__Penser à la rotation des équipes / projets pour les entrainer à arriver sur un projet existant, cas le plus courant dans l'univers de la programmation__
