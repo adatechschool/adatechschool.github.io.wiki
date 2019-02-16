@@ -19,6 +19,7 @@ Où recruter, comment recruter ?
 ## Ressources
 
 - https://ndpsoftware.com/git-cheatsheet.html
+- https://github.com/git-game/GIT-GAME
 
 ## Notes en vrac
 
