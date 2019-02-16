@@ -16,6 +16,10 @@ Où recruter, comment recruter ?
 
 - [[Salons de l'orientation]]
 
+## Ressources
+
+- https://ndpsoftware.com/git-cheatsheet.html
+
 ## Notes en vrac
 
 - [[FAQ]]
